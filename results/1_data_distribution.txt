@@ -1,0 +1,8 @@
+Median MPG threshold: 22.75
+Class distribution:
+efficiency
+0    196
+1    196
+Name: count, dtype: int64
+Features: ['cylinders', 'displacement', 'horsepower', 'weight', 'acceleration', 'model_year', 'origin']
+Total samples after cleaning: 392

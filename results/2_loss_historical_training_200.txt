@@ -1,0 +1,6 @@
+LOSS HISTORICAL TRAINING PER EPOCH
+Epoch:    0 and loss: 0.2269
+Epoch:   10 and loss: 0.1948
+Epoch:   20 and loss: 0.1905
+
+Early stopping on epoch 28, best loss: 0.1616

@@ -1,0 +1,2 @@
+Efficient car   (Toyota)  => Energy Efficient  (confidence: 66.0%)
+Inefficient car (Pontiac) => Energy Inefficient  (confidence: 100.0% inefficient)

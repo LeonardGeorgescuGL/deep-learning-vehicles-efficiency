@@ -1,0 +1,92 @@
+  1.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+  2.)  Predicted: Energy Efficient        Real: Energy Efficient
+  3.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+  4.)  Predicted: Energy Efficient        Real: Energy Efficient
+  5.)  Predicted: Energy Efficient        Real: Energy Efficient
+  6.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+  7.)  Predicted: Energy Efficient        Real: Energy Efficient
+  8.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+  9.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 10.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 11.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 12.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 13.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 14.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 15.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 16.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 17.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 18.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 19.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 20.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 21.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 22.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 23.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 24.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 25.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 26.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 27.)  Predicted: Energy Efficient        Real: Energy Inefficient
+ 28.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 29.)  Predicted: Energy Efficient        Real: Energy Inefficient
+ 30.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 31.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 32.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 33.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 34.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 35.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 36.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 37.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 38.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 39.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 40.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 41.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 42.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 43.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 44.)  Predicted: Energy Inefficient      Real: Energy Efficient
+ 45.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 46.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 47.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 48.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 49.)  Predicted: Energy Efficient        Real: Energy Inefficient
+ 50.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 51.)  Predicted: Energy Inefficient      Real: Energy Efficient
+ 52.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 53.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 54.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 55.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 56.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 57.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 58.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 59.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 60.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 61.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 62.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 63.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 64.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 65.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 66.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 67.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 68.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 69.)  Predicted: Energy Efficient        Real: Energy Inefficient
+ 70.)  Predicted: Energy Inefficient      Real: Energy Efficient
+ 71.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 72.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 73.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 74.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 75.)  Predicted: Energy Efficient        Real: Energy Inefficient
+ 76.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 77.)  Predicted: Energy Efficient        Real: Energy Efficient
+ 78.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+ 79.)  Predicted: Energy Inefficient      Real: Energy Inefficient
+
+Accuracy: 71/79 = 89.9%
+
+Classification Report:
+                    precision    recall  f1-score   support
+
+Energy Inefficient       0.93      0.88      0.90        43
+  Energy Efficient       0.87      0.92      0.89        36
+
+          accuracy                           0.90        79
+         macro avg       0.90      0.90      0.90        79
+      weighted avg       0.90      0.90      0.90        79
+
