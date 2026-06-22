@@ -170,8 +170,8 @@ The Pontiac prediction at 100% confidence reflects that its specs are so far out
 
 ```bash
 # 1. Clone
-git clone https://github.com/YOUR_USERNAME/DeepLearningEnergyPrediction.git
-cd DeepLearningEnergyPrediction
+git clone https://github.com/LeonardGeorgescuGL/deep-learning-vehicles-efficiency.git
+cd deep-learning-vehicles-efficiency
 
 # 2. Install
 pip install -r requirements.txt
